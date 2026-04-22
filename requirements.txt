@@ -1,0 +1,5 @@
+agno
+streamlit
+icalendar
+tavily-python
+openai
